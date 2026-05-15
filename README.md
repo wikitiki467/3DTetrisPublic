@@ -6,3 +6,5 @@ Dokumentace grafického enginu (Maturirní dokumentace), instalační a herní m
 Filip Krupička - Graphics engine
 
 Kryštof Komárek - Game logic
+
+Michael Klein - Game music
